@@ -224,6 +224,3 @@ dc_shell -f synth.tcl
 
 ---
 
-## 📜 License
-
-Add a license of your choice (for example MIT) before making the repository public.
